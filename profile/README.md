@@ -1,7 +1,6 @@
 # Praxis
 
-**Praxis** is a Student led engineering collective at 1337 Rabat building production grade systems from scratch through collaborative workflows and real world project management.
-
+**Praxis** is a Student led engineering collective at 1337 Rabat building production grade systems from scratch through collaborative workflows and real-world project management.
 
 We operate like a production engineering team, taking systems from initial architecture and task management through collaborative development, code reviews, testing, and release pipelines.
 
@@ -24,3 +23,22 @@ A self-contained, serverless relational database engine built from scratch in C 
 - **Embedded & Zero-Config Architecture:** Ships as both a static library (`lib13sql.a`) and a standalone CLI (`bin/13sql`), storing data in a single cross-platform file with no separate server process.
 - **Full ACID Compliance:** Supports atomic commits, rollbacks, and crash recovery.
 - **Complete SQL Engine:** Implements full SQL support including joins, triggers, views, subqueries, and complex query execution with a minimal memory footprint.
+
+## How to Get Invited to the Praxis GitHub Org
+
+Anyone who lands **1 validated and merged meaningful PR** on any `Praxis1337` repository—or actively contributes to a club project—receives a direct invite to the GitHub organization.
+
+**What counts as a meaningful contribution:**
+- Bug fixes, crash or memory-safety fixes, and edge-case hardening
+- New features, architecture support, or performance and security improvements
+- Real regression tests, fuzzing harnesses, or build and CI improvements
+- Substantial technical documentation or examples that help users and contributors
+
+**What does not count:**
+- Low-effort typo, formatting, or README-only PRs
+- Unverified or untested AI-generated PRs that break builds or fail to reproduce the issue
+
+**How it works:**
+1. Pick an open issue, report a bug you found, or propose a feature with the team on Discord.
+2. Open a PR with a clear explanation (and a reproduction or test when fixing a bug).
+3. Once your PR is reviewed, validated, and merged, you will receive your `Praxis1337` GitHub org invite directly.
